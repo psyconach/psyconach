@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Ignacio</h1>
+  <h1>Hi, I'm Ignacio Jaña</h1>
   <h3>Backend &amp; Cloud Developer | Python · TypeScript · AWS · Azure | Applied AI</h3>
   <p>Business Solutions Consultant at Toox · Los Andes, Chile (UTC-3)</p>
 </div>
