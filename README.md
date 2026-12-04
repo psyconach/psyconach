@@ -20,7 +20,7 @@ This code belongs to Toox and its clients, so it isn't public. I'm happy to walk
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **MIMS Chile** | Client project: website for an industrial services company in the mining sector. Contact form with EmailJS (company notification and auto-reply), responsive design across 3 breakpoints and scroll animations with IntersectionObserver. | HTML, CSS, JavaScript, EmailJS | [Live site](https://mimschile.cl/) · [Repository](https://github.com/psyconach/MIMS) |
+| **MIMS Chile** | Client project in production: website for an industrial services company in the mining sector. Responsive layout, a quote form with photo uploads, a news section the client edits through a CMS with invite-only login, and continuous deployment from GitHub. | HTML, CSS, JavaScript, Netlify Forms, Decap CMS, Netlify Identity | [Live site](https://mimschile.cl/) · [Repository](https://github.com/psyconach/MIMS_CHILE_V3) |
 | **Los Robles** | Academic project: medication administration system for a nursing home, with role-based access (Admin, Nurse, TENS) and Chilean RUT validation, a nursing dashboard with late-dose detection and stock control, and filtered CSV reports. 102 passing Django tests. | Django, Python, Bootstrap, SQLite | [Repository](https://github.com/Immorningstaar/los-robles) |
 
 MIMS lives on my student account, [@psyconach](https://github.com/psyconach).
