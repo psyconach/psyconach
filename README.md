@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Ignacio Jaña</h1>
+  <h1>Hi, I'm Ignacio</h1>
   <h3>Backend &amp; Cloud Developer | Python · TypeScript · AWS · Azure | Applied AI</h3>
   <p>Business Solutions Consultant at Toox · Los Andes, Chile (UTC-3)</p>
 </div>
@@ -21,14 +21,12 @@ This code belongs to Toox and its clients, so it isn't public. I'm happy to walk
 | Project | What it is | Stack | Links |
 |---|---|---|---|
 | **MIMS Chile** | Client project in production: website for an industrial services company in the mining sector. Responsive layout, a quote form with photo uploads, a news section the client edits through a CMS with invite-only login, and continuous deployment from GitHub. | HTML, CSS, JavaScript, Netlify Forms, Decap CMS, Netlify Identity | [Live site](https://mimschile.cl/) · [Repository](https://github.com/psyconach/MIMS_CHILE_V3) |
-| **Los Robles** | Academic project: medication administration system for a nursing home, with role-based access (Admin, Nurse, TENS) and Chilean RUT validation, a nursing dashboard with late-dose detection and stock control, and filtered CSV reports. 102 passing Django tests. | Django, Python, Bootstrap, SQLite | [Repository](https://github.com/Immorningstaar/los-robles) |
-
-MIMS lives on my student account, [@psyconach](https://github.com/psyconach).
+| **Los Robles** | Academic project: medication administration system for a nursing home, with role-based access (Admin, Nurse, TENS) and Chilean RUT validation, a nursing dashboard with late-dose detection and stock control, and filtered CSV reports. 102 passing Django tests. | Django, Python, Bootstrap, SQLite | [Repository](https://github.com/psyconach/los-robles) |
 
 **More academic projects (Duoc UC)**
 
-- [Clínica Bosque Verde](https://github.com/Immorningstaar/Clinica_web): clinic management web app with appointment scheduling, electronic medical records, simulated WebPay payments and FONASA/Isapre budget calculation. Django, Bootstrap, Oracle/SQLite.
-- [Raconto](https://github.com/Immorningstaar/appmovil_raconto): restaurant inventory mobile app with role-based access, offline SQLite storage, photo evidence and the OpenFoodFacts API. Angular, Ionic, Capacitor.
+- [Clínica Bosque Verde](https://github.com/psyconach/Clinica_web): clinic management web app with appointment scheduling, electronic medical records, simulated WebPay payments and FONASA/Isapre budget calculation. Django, Bootstrap, Oracle/SQLite.
+- [Raconto](https://github.com/psyconach/appmovil_raconto): restaurant inventory mobile app with role-based access, offline SQLite storage, photo evidence and the OpenFoodFacts API. Angular, Ionic, Capacitor.
 
 ## Tech stack
 
