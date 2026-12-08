@@ -1,12 +1,12 @@
 <div align="center">
   <h1>Hi, I'm Ignacio</h1>
-  <h3>Backend &amp; Cloud Developer | Python · TypeScript · AWS · Azure | Applied AI</h3>
+  <h3>Full Stack Developer | Angular · React · Python · TypeScript · AWS · Azure | Applied AI</h3>
   <p>Business Solutions Consultant at Toox · Los Andes, Chile (UTC-3)</p>
 </div>
 
 I build backend systems that automate real business processes on AWS and Azure. At Toox I write the code and also work directly with clients. I graduated from Duoc UC in 2026 as an Analista Programador Computacional (Computer Programming Analyst).
 
-## What I've built at Toox
+## What I've built at Tooxs
 
 This code belongs to Toox and its clients, so it isn't public. I'm happy to walk through the architecture.
 
