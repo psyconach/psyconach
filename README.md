@@ -4,7 +4,7 @@
   <p>Business Solutions Consultant at Toox · Los Andes, Chile (UTC-3)</p>
 </div>
 
-I build backend systems that automate real business processes on AWS and Azure. At Toox I write the code and also work directly with clients. I graduated from Duoc UC in 2026 as an Analista Programador Computacional (Computer Programming Analyst).
+I'm a full stack developer. I build web applications end to end with Angular, React, Python and TypeScript on AWS and Azure, automating real business processes.
 
 ## What I've built at Tooxs
 
@@ -35,6 +35,7 @@ My Duoc UC academic projects live on my university account, [@Immorningstaar](ht
 - **Languages:** Python · TypeScript · JavaScript · SQL
 - **Backend:** FastAPI · NestJS · Node.js · REST APIs · TypeORM
 - **AWS:** Lambda (container images) · API Gateway · SQS · DynamoDB · S3 · ECR · CloudFormation · Secrets Manager · CloudWatch
+- **Frontend:** Angular · React
 - **Azure:** API Management · Web App for Containers · Azure OpenAI · Azure DevOps
 - **DevOps:** Docker · CI/CD · OIDC federation · Git
 - **AI and computer vision:** Azure OpenAI · Model Context Protocol (MCP) · DINOv2 · LightGlue · ONNX Runtime · OpenCV
